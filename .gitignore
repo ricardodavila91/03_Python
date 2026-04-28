@@ -1,0 +1,126 @@
+# ============================================================
+# SEGREDOS E CREDENCIAIS - NUNCA COMMITAR
+# ============================================================
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+token.json
+client_secret*.json
+07_Lembretes/credentials.json
+07_Lembretes/token.json
+
+# ============================================================
+# DADOS DE AUDITORIA / EVIDENCIAS - SENSIVEIS
+# ============================================================
+Auditoria_Interna/
+02_Testes_e_Evidências/
+*.xlsx
+*.xls
+*.csv
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+
+# Bases SAP / arquivos de dados
+bases_sap/
+dados/
+data/
+input/
+output/
+
+# ============================================================
+# LOGS E ARTEFATOS DE EXECUCAO
+# ============================================================
+logs/
+*.log
+*.out
+relatorios/
+reports/
+exports/
+
+# ============================================================
+# MODELOS TREINADOS (geralmente grandes)
+# ============================================================
+*.pkl
+*.joblib
+*.h5
+*.onnx
+modelos/
+models/
+
+# ============================================================
+# PYTHON
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Ambientes virtuais
+venv/
+env/
+ENV/
+.venv/
+.env.venv
+
+# Testes / cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Streamlit
+.streamlit/secrets.toml
+
+# ============================================================
+# IDE / SISTEMA OPERACIONAL
+# ============================================================
+.vscode/launch.json
+.vscode/*.local.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# macOS
+.DS_Store
+
+# ============================================================
+# OUTROS
+# ============================================================
+*.tmp
+*.bak
+*.backup
+~$*

@@ -109,6 +109,9 @@ coverage.xml
 *.swo
 *~
 
+# Claude Code (configs locais da maquina)
+.claude/
+
 # Windows
 Thumbs.db
 Desktop.ini
